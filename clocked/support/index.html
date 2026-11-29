@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clocked support</title><style>
+:root { color-scheme: light dark; --bg: #f6f6f4; --fg: #1c2230; --muted: #5d6474; --card: #fff; --line: #e1e3e8; }
+@media (prefers-color-scheme: dark) { :root { --bg: #111318; --fg: #e9ebf0; --muted: #9aa1ae; --card: #1a1d24; --line: #2a2e37; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px max(20px, env(safe-area-inset-left)); }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+.badge { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+h1 { font-size: 30px; line-height: 1.15; margin: 0; }
+.tag { color: var(--muted); margin: 2px 0 0; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p, li { max-width: 65ch; }
+a { color: var(--accent); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 20px; margin: 12px 0; }
+.card h3 { font-size: 17px; margin: 16px 0 4px; }
+.card p { margin: 0 0 16px; color: var(--muted); }
+.promise { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.promise li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; font-weight: 600; }
+.button { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }
+nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; display: flex; gap: 16px; flex-wrap: wrap; }
+</style><style>:root{--accent:#5B4BF0}</style></head>
+<body><main><header><div class="badge" style="background:#5B4BF0"></div><div><h1>Clocked support</h1><p class="tag">Clocked · Shift calendar and pay tracker</p></div></header>
+<p>Clocked is free, with no ads and no subscriptions. If something isn't working, or you have an idea, I'd like to hear it.</p>
+<p><a class="button" href="https://github.com/RobBickel/apps/issues/new?title=Clocked%3A%20">Report a problem or suggest a feature</a></p>
+<p style="color:var(--muted);font-size:15px">This opens GitHub, which needs a free account. Please include your iPhone model and iOS version.</p>
+<h2>Common questions</h2>
+<div class="card"><h3>How is my pay estimated?</h3><p>Paid hours (shift length minus unpaid breaks) times your hourly rate, plus overtime, shift differentials and tips. The estimate is before taxes and deductions.</p></div><div class="card"><h3>How is overtime counted?</h3><p>Choose a rule in Settings: after 40 hours a week, after 8 hours a day or 40 a week, or after 12 hours a day. Overtime pays 1.5 times your rate. Daily overtime is counted first, so no hour is paid twice.</p></div><div class="card"><h3>Which week does an overnight shift count toward?</h3><p>The day and week it starts in.</p></div><div class="card"><h3>Can I get my shifts out of Clocked?</h3><p>Yes. Tap the share button at the top to export every shift as a spreadsheet (CSV) file.</p></div>
+<nav><a href="../privacy/">Privacy policy</a><a href="../../">All apps</a></nav>
+</main></body></html>
